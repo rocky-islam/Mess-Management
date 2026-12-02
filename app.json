@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "MessMate",
+    "slug": "mess-management",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "scheme": "messmate",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F5132"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/d8ccf21e-af4b-44e2-ad5a-62738a31343f"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow MessMate to access your camera to scan mess invitation QR codes."
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mdrockyislam.messmate",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Allow MessMate to access your camera to scan mess invitation QR codes."
+      }
+    },
+    "android": {
+      "package": "com.mdrockyislam.messmate",
+      "permissions": [
+        "android.permission.CAMERA"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#0F5132",
+        "foregroundImage": "./assets/logo.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/logo.png",
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d8ccf21e-af4b-44e2-ad5a-62738a31343f"
+      },
+      "appName": "MessMate",
+      "developerName": "Md Rocky Islam",
+      "developerWebsite": "https://mdrockyislam.vercel.app",
+      "defaultTimezone": "Asia/Dhaka",
+      "defaultCurrency": "BDT"
+    }
+  }
+}
